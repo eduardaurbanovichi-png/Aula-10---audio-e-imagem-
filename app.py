@@ -49,7 +49,8 @@ if menu == "Captura & Processamento":
             st.success("Imagem capturada com sucesso!")
             # Convertendo a imagem do Streamlit para o formato do OpenCV (se precisar processar)
             bytes_data = foto_capturada.getvalue()
-            cv_image = cv2.imdecode(np.frombuffer(bytes_data, np.uintuint8), cv2.IMREAD_COLOR)
+            cv_image = cv2.imdecode(np.frombuffer(bytes_data, np.uint8), cv2.IMREAD_COLOR)
+            # cv_image = cv2.imdecode(np.frombuffer(bytes_data, np.uintuint8), cv2.IMREAD_COLOR)
             # O seu modelo de Visão Computacional (YOLO, OpenCV, etc.) entra aqui
 
     with col2:
